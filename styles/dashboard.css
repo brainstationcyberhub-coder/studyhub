@@ -179,8 +179,9 @@ blockquote{
     width: 60px;
     border-radius: 50%;
     margin-left: 10px;
+    border: 2px solid #F4C542;
 }
-.content4 #isfaqevandipro, .content4 #ibtishammuhit .content4 #islamjahidulinfo{
+.content4 #isfaqevandipro, .content4 #ibtishammuhit, .content4 #islamjahidulinfo{
     display: flex;
     align-items: center;
     gap: 10px;
