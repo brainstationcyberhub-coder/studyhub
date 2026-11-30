@@ -180,7 +180,7 @@ blockquote{
     border-radius: 50%;
     margin-left: 10px;
 }
-.content4 #isfaqevandipro, .content4 #ibtishammuhit .content4 #islamjahidul{
+.content4 #isfaqevandipro, .content4 #ibtishammuhit .content4 #islamjahidulinfo{
     display: flex;
     align-items: center;
     gap: 10px;
@@ -189,12 +189,12 @@ blockquote{
     display: flex;
     flex-direction: column;
 }
-.content4 #isfaqevandipro h4, .content4 #ibtishammuhit h4, .content4 #islamjahidul h4{
+.content4 #isfaqevandipro h4, .content4 #ibtishammuhit h4, .content4 #islamjahidulinfo h4{
     margin: 0;
     color: white;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
-.content4 #isfaqevandipro p, .content4 #ibtishammuhit p, .content4 #islamjahidul p{
+.content4 #isfaqevandipro p, .content4 #ibtishammuhit p, .content4 #islamjahidulinfo p{
     margin: 0;
     color: #F4C542;
     font-size: 14px;
